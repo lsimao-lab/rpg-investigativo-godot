@@ -1,0 +1,14 @@
+# Cache local gerado pelo editor do Godot 4
+.godot/
+
+# Pastas de exportação (PC e Web)
+builds/
+exports/
+*.exe
+*.pck
+*.wasm
+*.zip
+
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
